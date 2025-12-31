@@ -18,7 +18,7 @@ def main():
     char_dict = get_char_count(book_text)
     sorted_dict = get_sorted_dict(char_dict)
     print("============ BOOKBOT ============")
-    print("Analyzing book found at books/frankenstein.txt...")
+    print(f"Analyzing book found at {filepath}...")
     print("----------- Word Count ----------")
     print(f"Found {word_count} total words")
     print("--------- Character Count -------")
